@@ -1,0 +1,15 @@
+{
+  "locations": [
+    "London",
+    "St. Thomas"
+  ],
+  "province": "Ontario",
+  "country": "Canada",
+  "poll_interval_seconds": 60,
+  "job_keywords_any": [
+    "warehouse",
+    "fulfillment",
+    "associate"
+  ],
+  "open_links_on_alert": true
+}
